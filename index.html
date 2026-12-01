@@ -12,13 +12,14 @@
   <meta property="og:description" content="Licensed mobile bar and light catering for weddings, company events and private parties across Nova Scotia.">
   <meta property="og:url" content="https://goldenservice.ca/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://goldenservice.ca/champagne-toast-service-wedding-events.jpg">
-  <meta property="og:image:width" content="2400">
-  <meta property="og:image:height" content="1160">
+  <meta property="og:image" content="https://goldenservice.ca/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Golden Service bartender pouring champagne at a Nova Scotia event">
   <meta property="og:site_name" content="Golden Service Mobile Bar & Catering">
   <meta property="og:locale" content="en_CA">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://goldenservice.ca/og-home.jpg">
   <meta name="theme-color" content="#17140f">
 
   <!-- Favicon -->
@@ -37,8 +38,10 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "https://goldenservice.ca/#business",
     "name": "Golden Service Mobile Bar & Catering",
     "url": "https://goldenservice.ca",
+    "logo": "https://goldenservice.ca/android-chrome-512x512.png",
     "telephone": "+19024970006",
     "email": "hello@goldenservice.ca",
     "description": "Licensed mobile bar and light catering for weddings, company events, private parties and festivals across Nova Scotia. Halifax based, with over a decade behind the bar.",
@@ -72,7 +75,6 @@
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Light fare trays", "description": "Fruit, veggie and cheese trays, each serving 15 to 20 guests." } }
       ]
     },
-    "servesCuisine": "Bar & Catering",
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
@@ -175,7 +177,7 @@
     .gs-clients-more p{font-size:16px;color:var(--gs-body);line-height:1.9;margin:0 auto;max-width:70ch}
     .gs-clients-more .gs-clients-lead{font-weight:600;color:var(--gs-ink);margin-bottom:4px}
     .gs-served .gs-sv{white-space:nowrap}
-    .gs-served .gs-sep.is-edge{display:none}
+    .gs-served .gs-sep.is-edge{visibility:hidden}
 
     /* BAR STYLES */
     .gs-tier-body{font-size:16px;color:var(--gs-text-on-dark);line-height:1.7;margin:0 0 28px;flex:1}
@@ -402,7 +404,7 @@
       </div>
       <div class="gs-clients-more" data-reveal>
         <p class="gs-clients-lead">Also served</p>
-        <p class="gs-served"><span class="gs-sv">Atlantic International Film Festival</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Deloitte</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">EY</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Greenfoot Energy Centre</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Halifax Regional Municipality</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">NS Power</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">RBC Centre</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Skate Canada</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">TD Halifax Jazz Festival</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">TELUS</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">The Junos</span> <span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">plus more</span></p>
+        <p class="gs-served"><span class="gs-sv">Atlantic International Film Festival</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Deloitte</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">EY</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Greenfoot Energy Centre</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Halifax Regional Municipality</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">NS Power</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">RBC Centre</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">Skate Canada</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">TD Halifax Jazz Festival</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">TELUS</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">The Junos</span>&nbsp;<span class="gs-sep" aria-hidden="true">&middot;</span> <span class="gs-sv">plus more</span></p>
       </div>
     </div></section>
 
@@ -441,7 +443,7 @@
           <form id="gsForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
             <input type="hidden" name="access_key" value="cbef750b-b37a-4d63-a776-7276fa377355">
             <input type="hidden" name="from_name" value="Golden Service Website">
-            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
 
             <div id="gsStep1">
               <div class="gs-row">
@@ -693,24 +695,25 @@
     };
   })();
 
-  // Also Served: hide any separator dot that lands at the start or end of a line.
+  // Also Served: hide any separator dot that lands at the end of a line.
   (function(){
     var list = document.querySelector('.gs-served');
     if(!list) return;
     var seps = list.querySelectorAll('.gs-sep');
+    // Each dot is glued to the name before it (&nbsp;), so a dot can only ever end a line.
+    // visibility:hidden keeps the layout fixed, so one measuring pass is enough.
     function tidy(){
-      seps.forEach(function(sep){ sep.classList.remove('is-edge'); });
       seps.forEach(function(sep){
-        var prev = sep.previousElementSibling, next = sep.nextElementSibling;
-        var top = sep.getBoundingClientRect().top;
-        if(Math.abs(prev.getBoundingClientRect().top - top) > 2 || Math.abs(next.getBoundingClientRect().top - top) > 2){
-          sep.classList.add('is-edge');
-        }
+        var next = sep.nextElementSibling;
+        var edge = Math.abs(next.getBoundingClientRect().top - sep.getBoundingClientRect().top) > 2;
+        sep.classList.toggle('is-edge', edge);
       });
     }
     var t;
     window.addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(tidy, 120); });
-    if(document.fonts && document.fonts.ready){ document.fonts.ready.then(tidy); }
+    // Re-run once web fonts swap in: names change width, so line breaks move.
+    if(document.fonts){ document.fonts.ready.then(tidy); if(document.fonts.addEventListener){ document.fonts.addEventListener('loadingdone', tidy); } }
+    window.addEventListener('load', tidy);
     tidy();
   })();
 
