@@ -14,7 +14,7 @@ Priority: **P1** = costs leads or rankings now. **P2** = worth doing this month.
 
 | # | Pri | Item | Status / proposal |
 |---|---|---|---|
-| 1 | P1 | No analytics on any page, so there is no way to count quote form submits or see which page they came from. | 2026-12-01: TK chose Cloudflare Web Analytics (automatic setup) and is turning it on. Cloudflare injects the beacon at the edge, so it will never appear in the repo source: verify with `curl -s https://goldenservice.ca/ \| grep cloudflareinsights`, not by reading the HTML. Do not add a script tag. Still open: counting quote submits (Cloudflare counts page views only). |
+| 1 | P2 | Quote form submits are not counted, so there is no way to see which page a quote came from. | Cloudflare Web Analytics is ALREADY ON (automatic setup, enabled ~May 2026; page views show in the dashboard). Cloudflare only injects the beacon for browser requests, so a plain `curl` or reading the repo shows nothing. Verify with a browser User-Agent: `curl -s -A "Mozilla/5.0 ... Chrome/131.0 Safari/537.36" --compressed https://goldenservice.ca/ \| grep cloudflareinsights`. Do not add a script tag and do not re-raise "no analytics". Open question for TK: whether to track quote submits (would need GA4 or a Meta pixel; Cloudflare counts page views only). |
 | 2 | P3 | Holiday packages taken off `/corporate/` on 2026-12-01 (most parties already booked). | Bring back in early September 2027 for the next season: saved HTML and steps in `_docs/holiday-packages-corporate.html`. Raise this as a reminder from 2027-08-15. |
 | 3 | P2 | PageSpeed Insights / Core Web Vitals never run (carried from November report). | TK: run pagespeed.web.dev on `/`, `/corporate/`, `/weddings/`. Local check: homepage ~320 KB on first load at 390px, no console errors, no horizontal scroll. |
 | 4 | P3 | Cloudflare dashboard Bots / AI Crawl Control not inspected (carried). Live behaviour shows no blocking. | TK: 30-second check. |
@@ -27,6 +27,7 @@ Priority: **P1** = costs leads or rankings now. **P2** = worth doing this month.
 
 | Date | Item |
 |---|---|
+| 2026-12-01 | Item 1 corrected: Cloudflare Web Analytics was already running; the first audit missed it because the beacon is only injected for browser requests. |
 | 2026-12-01 | Holiday packages, banner, nav link and holiday FAQ removed from `/corporate/` (TK). Hero CTA now "Check your date". Title, meta, schema and llms.txt no longer say holiday. |
 | 2026-12-01 | Mobile hamburger tap area 30x24 → 44x44 (invisible hit area, no visual change). |
 | 2026-12-01 | Footer links and social icons tap areas 17-18px → ~41-44px on all pages (invisible hit area). |
