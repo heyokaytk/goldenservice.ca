@@ -1,0 +1,92 @@
+<!-- Holiday packages for /corporate/, taken down 2026-12-01 (most holiday parties already booked).
+To bring back in the fall (Sept/Oct):
+  1. Paste the banner right after the skip-link script, before <nav>.
+  2. Paste the section between the LOGOS section and <!-- EVERY EVENT -->.
+  3. Re-add <li><a href="#holiday">Packages</a></li> to the nav and <a href="#holiday">Packages</a> to the mobile menu.
+  4. Paste the banner script at the top of the page's main <script>; set the hero CTA (id="gsHeroCta") to "Check December availability &rarr;".
+  5. Put "Holiday" back in the <title>, meta description, og:title and Service schema name, and restore the holiday FAQ and llms.txt package lines (see git history around this commit).
+  Shared CSS (.gs-holiday*, .gs-tiers, .gs-tier*, .gs-promises) is still in /styles.css.
+  The page-only rule ".gs-tier.featured{background:var(--gs-ink-soft)}" and the 980px rules for .gs-holiday-head / .gs-holiday-photo were removed from the page <style>.
+-->
+
+<!-- BANNER -->
+  <div class="gs-banner" id="gsBanner" role="region" aria-label="Announcement">
+    Now booking December holiday parties.<a href="#holiday">See packages &rarr;</a>
+  </div>
+
+<!-- SECTION -->
+    <!-- HOLIDAY -->
+    <section class="gs-holiday" id="holiday" aria-labelledby="gsHolidayTitle">
+      <div class="gs-shell">
+        <div class="gs-holiday-head" data-reveal>
+          <h2 class="gs-title" id="gsHolidayTitle">The <em>Holiday Bar</em></h2>
+          <p>A year-end party your team will actually talk about. Licensed, staffed and fully handled, so you get to enjoy it too. December Fridays book first.</p>
+        </div>
+
+        <div class="gs-holiday-photo" data-reveal><picture><source type="image/webp" srcset="/holiday-party-champagne-bar-halifax-640.webp 640w, /holiday-party-champagne-bar-halifax-1024.webp 1024w, /holiday-party-champagne-bar-halifax-1600.webp 1600w" sizes="(max-width: 1160px) calc(100vw - 48px), 1112px"><img src="/holiday-party-champagne-bar-halifax.jpg" alt="Rows of champagne flutes poured and ready in front of a decorated Christmas tree at a holiday party" loading="lazy" width="1800" height="1200"></picture></div>
+
+        <div class="gs-tiers" data-reveal>
+          <article class="gs-tier">
+            <h3>The Office Toast</h3>
+            <p class="gs-tier-for">20 to 60 guests, in your office</p>
+            <dl>
+              <div><dt>Format</dt><dd>2 hours, drink tickets for every guest</dd></div>
+              <div><dt>Signature</dt><dd>1 holiday cocktail on the menu</dd></div>
+            </dl>
+            <a href="#quote" class="gs-tier-cta" data-package="The Office Toast">Get pricing</a>
+          </article>
+          <article class="gs-tier featured">
+            <h3>The Holiday Social</h3>
+            <p class="gs-tier-for">50 to 150 guests, office or venue</p>
+            <dl>
+              <div><dt>Format</dt><dd>3 to 4 hours, drink tickets, then a cash bar</dd></div>
+              <div><dt>Signature</dt><dd>2 holiday cocktails on the menu</dd></div>
+            </dl>
+            <a href="#quote" class="gs-tier-cta" data-package="The Holiday Social">Get pricing</a>
+          </article>
+          <article class="gs-tier">
+            <h3>The Year-End Gala</h3>
+            <p class="gs-tier-for">100+ guests, full production</p>
+            <dl>
+              <div><dt>Format</dt><dd>Open bar for the full evening</dd></div>
+              <div><dt>Signature</dt><dd>Custom menu, a cocktail named for your company and printed menu cards</dd></div>
+            </dl>
+            <a href="#quote" class="gs-tier-cta" data-package="The Year-End Gala">Get pricing</a>
+          </article>
+        </div>
+        <p class="gs-holiday-anchor">From 20-person office toasts to <strong>full-scale galas</strong>. Tell us your headcount and we'll send exact pricing, usually within a few hours. Want food too? Add fruit, veggie or cheese trays at $75 each, each serving 15 to 20 guests.</p>
+
+        <div class="gs-promises" data-reveal>
+          <div>
+            <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Licensing handled</h3>
+            <p>We apply for the special event licence at no extra charge.</p>
+          </div>
+          <div>
+            <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 1 .7V2l-1 .7-3-2-3 2-3-2-3 2-3-2z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>One invoice</h3>
+            <p>HST included, PO-ready, no surprise charges.</p>
+          </div>
+          <div>
+            <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>Staff that scale</h3>
+            <p>More guests, more bartenders. You don't have to think about it.</p>
+          </div>
+          <div>
+            <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Responsible service</h3>
+            <p>Serve Right certified bartenders and a managed last call.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- SCRIPT -->
+<script>
+  // Holiday banner: shown Oct 1 to Dec 20 (and during the pre-season launch week).
+  (function(){
+    var b = document.getElementById('gsBanner');
+    var d = new Date(), m = d.getMonth(), day = d.getDate();
+    var inSeason = (m === 8 && day >= 20) || m === 9 || m === 10 || (m === 11 && day <= 20);
+    if(b && !inSeason) b.hidden = true;
+    var cta = document.getElementById('gsHeroCta');
+    if(cta && !inSeason) cta.innerHTML = 'Check your date &rarr;';
+  })();
+
+</script>

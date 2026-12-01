@@ -57,10 +57,6 @@
 - One invoice with HST included, ready for a purchase order or expense report.
 - A deposit holds the date. The balance is invoiced after the event, payable net 15 by EFT or against a PO.
 - Year-round corporate events: client events, staff appreciation nights, product launches, conferences and production wrap parties, in offices, venues, shops and yards.
-- Holiday party packages (pricing on request):
-  - The Office Toast: 20 to 60 guests in the office, 2 hours, drink tickets for every guest, 1 holiday cocktail.
-  - The Holiday Social: 50 to 150 guests, 3 to 4 hours, drink tickets then a cash bar, 2 holiday cocktails.
-  - The Year-End Gala: 100+ guests, open bar for the full evening, custom menu with a cocktail named for the company and printed menu cards.
 - Past clients include Dalhousie University, Grant Thornton, McInnes Cooper, QEII Foundation, Volta, COVE, Maritime Museum of the Atlantic, Halifax Public Libraries, Deloitte, EY, TELUS, NS Power, RBC Centre, Halifax Regional Municipality, The Junos and the TD Halifax Jazz Festival. More than 40 companies and institutions in total.
 - For festivals and larger events, Golden Service can also manage full event operations: site plans, permits and staffing.
 
@@ -68,7 +64,7 @@
 
 - [Home](https://goldenservice.ca/): Overview of services, bar styles, reviews, FAQ and the quote form.
 - [Weddings](https://goldenservice.ca/weddings/): Wedding bar service, what's included, bar styles, the full list of venues worked, wedding FAQ and a wedding quote form.
-- [Corporate events](https://goldenservice.ca/corporate/): Holiday party packages, client list, procurement details (insurance, licensing, invoicing, payment terms) and a corporate quote form.
+- [Corporate events](https://goldenservice.ca/corporate/): Corporate event formats, client list, procurement details (insurance, licensing, invoicing, payment terms) and a corporate quote form.
 - [Wedding bar planning guide](https://goldenservice.ca/wedding-bar-guide/): How much alcohol to plan for (1 to 1.5 drinks per guest per hour), open bar vs drink tickets vs cash bar, Nova Scotia special event liquor licensing, what a full-service bar covers, booking timeline and questions to ask a bar company.
 - [Nova Scotia liquor licence guide](https://goldenservice.ca/liquor-licence-guide/): When an event needs a Special Occasion Liquor Licence, the three licence classes, rules (legal alcohol sources, Serve Right servers), outdoor requirements and applying at least 10 days ahead.
 - [Get a quote](https://goldenservice.ca/#quote): Quote request form. Most quotes go out within a few hours.

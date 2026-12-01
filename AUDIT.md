@@ -14,8 +14,8 @@ Priority: **P1** = costs leads or rankings now. **P2** = worth doing this month.
 
 | # | Pri | Item | Status / proposal |
 |---|---|---|---|
-| 1 | P1 | No analytics or Meta pixel on any page, so there is no way to count quote form submits or see which page they came from. | Decision for TK: pick one. (a) Cloudflare Web Analytics: free, no cookies, no banner, one script tag, page views only. (b) GA4 with a `generate_lead` event on Web3Forms success. (c) Meta pixel too if Golden Service will run Meta ads. Send the ID and the agent will add it. |
-| 2 | P2 | Corporate page banner "Now booking December holiday parties" and hero CTA "Check December availability" go stale on Jan 1. | Proposed January wording: banner "Now booking 2027 client events and staff parties." CTA "Check your date". Agent will not change it without a yes. |
+| 1 | P1 | No analytics on any page, so there is no way to count quote form submits or see which page they came from. | 2026-12-01: TK chose Cloudflare Web Analytics (automatic setup) and is turning it on. Cloudflare injects the beacon at the edge, so it will never appear in the repo source: verify with `curl -s https://goldenservice.ca/ \| grep cloudflareinsights`, not by reading the HTML. Do not add a script tag. Still open: counting quote submits (Cloudflare counts page views only). |
+| 2 | P3 | Holiday packages taken off `/corporate/` on 2026-12-01 (most parties already booked). | Bring back in early September 2027 for the next season: saved HTML and steps in `_docs/holiday-packages-corporate.html`. Raise this as a reminder from 2027-08-15. |
 | 3 | P2 | PageSpeed Insights / Core Web Vitals never run (carried from November report). | TK: run pagespeed.web.dev on `/`, `/corporate/`, `/weddings/`. Local check: homepage ~320 KB on first load at 390px, no console errors, no horizontal scroll. |
 | 4 | P3 | Cloudflare dashboard Bots / AI Crawl Control not inspected (carried). Live behaviour shows no blocking. | TK: 30-second check. |
 | 5 | P3 | Old WordPress URLs (`/tag/cafe/`, `/blog/` etc.) still in Google, all 404 (carried). | Optional: Search Console removals. They will drop on their own. |
@@ -27,6 +27,7 @@ Priority: **P1** = costs leads or rankings now. **P2** = worth doing this month.
 
 | Date | Item |
 |---|---|
+| 2026-12-01 | Holiday packages, banner, nav link and holiday FAQ removed from `/corporate/` (TK). Hero CTA now "Check your date". Title, meta, schema and llms.txt no longer say holiday. |
 | 2026-12-01 | Mobile hamburger tap area 30x24 → 44x44 (invisible hit area, no visual change). |
 | 2026-12-01 | Footer links and social icons tap areas 17-18px → ~41-44px on all pages (invisible hit area). |
 | 2026-12-01 | Hero "Or call 902-497-0006" link tap area 21px → 45px. |
