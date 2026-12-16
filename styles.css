@@ -69,8 +69,8 @@ html.gs-menu-locked, html.gs-menu-locked body{overflow:hidden;height:100%}
 /* NAV */
 .gs-nav{background:var(--gs-frost);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--gs-line);padding:16px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:var(--z-sticky);transition:box-shadow .3s var(--gs-ease)}
 .gs-nav.gs-nav--scrolled{box-shadow:0 8px 24px -18px rgba(23,20,15,.4)}
-.gs-nav-logo{font-family:var(--gs-font-display);font-size:19px;font-weight:700;letter-spacing:.5px;color:var(--gs-ink);text-decoration:none}
-.gs-nav-logo span{color:var(--gs-gold-deep)}
+.gs-nav-logo{display:block;line-height:0;text-decoration:none}
+.gs-nav-logo img{display:block;height:22px;width:auto}
 .gs-nav-links{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 .gs-nav-links a{font-size:13px;font-weight:600;color:var(--gs-body);text-decoration:none;letter-spacing:.8px;text-transform:uppercase;position:relative;padding-bottom:3px}
 .gs-nav-links a::after{content:'';position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gs-gold);transition:right .25s var(--gs-ease)}
@@ -224,8 +224,8 @@ fieldset{border:none;margin:0 0 20px;padding:0}
 
 /* FOOTER */
 .gs-footer-top{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding-bottom:30px;border-bottom:1px solid var(--gs-line-on-dark);flex-wrap:wrap;gap:16px}
-.gs-footer-logo{font-family:var(--gs-font-display);font-size:20px;font-weight:700;color:var(--gs-white);text-decoration:none}
-.gs-footer-logo span{color:var(--gs-gold)}
+.gs-footer-logo{display:block;line-height:0;text-decoration:none}
+.gs-footer-logo img{display:block;height:24px;width:auto}
 .gs-footer-links{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
 .gs-footer-links a{font-size:13px;color:var(--gs-body-on-dark);text-decoration:none;letter-spacing:.5px;font-weight:500;transition:color .2s;position:relative}
 .gs-footer-links a:not(.gs-footer-social)::after{content:'';position:absolute;inset:-12px -8px}
@@ -398,6 +398,7 @@ fieldset{border:none;margin:0 0 20px;padding:0}
 }
 @media(max-width:560px){
   .gs-nav{padding:14px 20px}
+  .gs-nav-logo img{height:19px}
   .gs-row,.gs-choices{grid-template-columns:1fr}
   .gs-row{gap:0}
   .gs-trust ul{justify-content:flex-start;gap:10px 22px}
