@@ -12,7 +12,7 @@ web
 - **Private party hosts, festivals and public events.**
 
 ## Product Purpose
-Golden Service Mobile Bar & Catering is a licensed mobile bar setup (never a trailer or food truck) for indoor and outdoor events in Halifax and across Nova Scotia. It supplies the alcohol, licensing, staff, mixers, ice, garnishes, glassware and debit machines, sets up before guests arrive and tears down after. Success on the site is a completed quote request.
+Golden Service Mobile Bar & Catering is a licensed mobile bar setup (never a trailer or food truck) for indoor and outdoor events in Halifax and across Nova Scotia. It supplies the alcohol, licensing, staff, mixers, ice, garnishes, cups (or the client's rented glassware) and debit machines, sets up before guests arrive and tears down after. Success on the site is a completed quote request.
 
 ## Positioning
 One vendor handles the whole bar: licence, staff, stock, setup, teardown and one itemized invoice. The strongest fit for corporate work is companies hosting in their own space or at unlicensed venues (offices, coworking spaces, galleries, museums, warehouses), where licensing and host liability are the buyer's worry.
