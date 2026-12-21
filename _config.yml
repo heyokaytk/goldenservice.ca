@@ -1,0 +1,6 @@
+# GitHub Pages: keep internal working files off the live site.
+# They stay in the repo for the website agent.
+exclude:
+  - PRODUCT.md
+  - AUDIT.md
+  - CLAUDE.md

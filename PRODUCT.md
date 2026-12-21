@@ -19,7 +19,6 @@ One vendor handles the whole bar: licence, staff, stock, setup, teardown and one
 
 ## Operating Context
 - Quotes are requested through a Web3Forms form (endpoint `https://api.web3forms.com/submit`, delivering to hello@goldenservice.ca) and answered by Tristan by email.
-- Bartenders are hired per event; December Friday capacity is 10+ staff.
 - Special event liquor licences are applied for on the client's behalf at no extra charge.
 
 ## Capabilities and Constraints
@@ -28,7 +27,7 @@ One vendor handles the whole bar: licence, staff, stock, setup, teardown and one
 - Corporate payment terms: deposit holds the date; balance invoiced net 15 after the event. PO and EFT accepted.
 - Liability insurance: $5M. Certificate of insurance on request.
 - All bartenders are Serve Right (responsible beverage service) certified.
-- Pricing on the corporate page: no bar prices anywhere (no tiers, no "under $1,000" anchor, no sample quote; client events range up to ~$20K and a low anchor undercuts them). Exact pricing goes out by email. Only public price: $75 catering trays.
+- Pricing on the corporate page: no bar prices anywhere (no tiers, no price anchors, no sample quote). Exact pricing goes out by email. Only public price: $75 catering trays.
 - Response time promise: "Most quotes go out within a few hours."
 - Food: 3 licensed commercial kitchens. Food is prepped off-site and dropped off per permit guidelines. Golden Service carries the insurance, has chafers and transport, and provides its own contract. This makes production crew catering possible; per-head pricing and travel range are quoted per client, never published.
 
@@ -38,10 +37,10 @@ One vendor handles the whole bar: licence, staff, stock, setup, teardown and one
 - Site copy uses periods or rewording instead of em dashes.
 
 ## Evidence on Hand
-- 40+ corporate and institutional clients (backed by an internal spreadsheet). 100+ events a year. Over a decade in business: say "over a decade" or "10+ years", never a founding year (outside listings disagree on it).
+- 40+ corporate and institutional clients. 100+ events a year. Over a decade in business: say "over a decade" or "10+ years", never a founding year (outside listings disagree on it).
 - 52 five-star Google reviews: https://g.page/r/CfQs7OFa7ljxEB0/review
-- Client logos in `client-logos/` are cleared for display. Deloitte, EY, TELUS, RBC Centre, NS Power, The Junos and others may be named in text but NOT shown as logos (client privacy policies).
-- No corporate testimonials exist yet. Do not invent any.
+- Client logos in `client-logos/` are cleared for display. Never add a logo that isn't in that folder. Clients already named in text on the site stay text only.
+- Only use testimonials TK supplies. Do not invent any.
 
 ## Product Principles
 1. Remove work from the buyer: every claim should answer "what do I not have to do?"
